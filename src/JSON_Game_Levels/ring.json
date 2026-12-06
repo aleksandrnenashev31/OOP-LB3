@@ -1,0 +1,353 @@
+{
+  "current_level": 0,
+  "generator_type": 0,
+  "field": {
+    "cells": [
+      {
+        "explored_ally": true,
+        "explored_enemy": false,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 4,
+        "y": 0
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 4,
+        "y": 1
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 4,
+        "y": 2
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 4,
+        "y": 3
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 0,
+        "y": 4
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 1,
+        "y": 4
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 2,
+        "y": 4
+      },
+      {
+        "explored_ally": true,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 3,
+        "y": 4
+      },
+      {
+        "explored_ally": false,
+        "explored_enemy": true,
+        "inaccessibility": 50,
+        "passable": true,
+        "statuses": [],
+        "terrain": 1,
+        "x": 4,
+        "y": 4
+      }
+    ]
+  },
+  "height": 5,
+  "last_turn_robot_id": -1,
+  "registry": {
+    "factories": [],
+    "robots": [
+      {
+        "abilities": [],
+        "attack": {
+          "cost": 60,
+          "value": 22
+        },
+        "coords": {
+          "x": 1,
+          "y": 1
+        },
+        "energy": {
+          "cur": 110,
+          "max": 110
+        },
+        "exp": {
+          "cur": 0,
+          "to_advance": 140
+        },
+        "faction": 1,
+        "hp": {
+          "cur": 110,
+          "max": 110
+        },
+        "id": 0,
+        "is_playable": true,
+        "items": [],
+        "level": 1,
+        "reward": 20,
+        "stamina": {
+          "cur": 105,
+          "max": 105
+        },
+        "statuses": [
+          {
+            "duration": 3,
+            "power": 20,
+            "type": 4
+          }
+        ],
+        "type": 2,
+        "updates_num": 0,
+        "upgrade_ability_cost": 0,
+        "view_radius": 5
+      },
+      {
+        "abilities": [
+          {
+            "level": 1,
+            "type": 3
+          }
+        ],
+        "attack": {
+          "cost": 60,
+          "value": 22
+        },
+        "coords": {
+          "x": 3,
+          "y": 3
+        },
+        "energy": {
+          "cur": 110,
+          "max": 110
+        },
+        "exp": {
+          "cur": 0,
+          "to_advance": 140
+        },
+        "faction": 0,
+        "hp": {
+          "cur": 110,
+          "max": 110
+        },
+        "id": 1,
+        "is_playable": false,
+        "items": [],
+        "level": 1,
+        "reward": 20,
+        "stamina": {
+          "cur": 105,
+          "max": 105
+        },
+        "statuses": [],
+        "type": 1,
+        "updates_num": 0,
+        "upgrade_ability_cost": 0,
+        "view_radius": 5
+      }
+    ]
+  },
+  "width": 5
+}
